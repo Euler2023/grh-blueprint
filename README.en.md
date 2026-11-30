@@ -30,7 +30,7 @@ This Chinese-language blueprint is based on the readable edition of [lsernau/grh
 
 ## Updates
 
-- **2026-11-30**: Rewrote the English and Chinese monograph abstracts detailing the `lsernau/grh-lean` source, the Codex/Gemini drafting and verification workflow, the 24-squares-to-theta-lifts background draft, and sharing on Hexagon (`hexagonmath.org`); rebuilt both PDFs and added the self-contained English submission archive `monograph/GRH_Monograph_EN_hexagon.zip` (portable `pdfLaTeX`/`XeLaTeX`/`LuaLaTeX`).
+- **2026-11-30**: Rewrote the English and Chinese monograph abstracts detailing the `lsernau/grh-lean` source, the Codex/Gemini drafting and verification workflow, the 24-squares-to-theta-lifts background draft, and sharing on Hexagon (`hexagonmath.org`); rebuilt both PDFs and added the pure-`.tex` self-contained English submission archive `monograph/GRH_Monograph_EN_hexagon.zip` (inlined bibliography, portable `pdfLaTeX`/`XeLaTeX`/`LuaLaTeX`).
 - **2026-11-27**: Added the full English monograph edition (`monograph/GRH_Monograph_EN.pdf` and `monograph/en/`), updated the Chinese monograph edition and bilingual titles, and introduced a redesigned shared vector TikZ cover illustration featuring a 50-digit Hardy $Z(t)$ curve, the first six nontrivial zeros, and a clickable proof roadmap.
 
 ## Read the HTML edition locally
