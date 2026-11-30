@@ -25,10 +25,12 @@
 
 - [在 GitHub 预览中文专著 PDF](monograph/GRH_Monograph.pdf)
 - [在 GitHub 预览英文专著 PDF](monograph/GRH_Monograph_EN.pdf)
+- [英文版 Hexagon 提交源码包（ZIP）](monograph/GRH_Monograph_EN_hexagon.zip)
 - [LaTeX 源码与编译说明](monograph/README.md)
 
 ## Updates
 
+- **2026-11-30**：重写中英文专著摘要（补充基于 `lsernau/grh-lean` 及 Codex/Gemini 的编写与核对流程、24 平方和到 Theta 提升的背景草稿及 Hexagon 公开核验说明），重编中英文 PDF，并新增面向 `hexagonmath.org` 提交的自包含英文源码压缩包 `monograph/GRH_Monograph_EN_hexagon.zip`（兼容 `pdfLaTeX`/`XeLaTeX`/`LuaLaTeX`）。
 - **2026-11-27**：新增完整英文版专著（`monograph/GRH_Monograph_EN.pdf` 及 `monograph/en/` 源码）；更新中文版专著修订内容与中英文书名；重绘中英文共用的全矢量 TikZ 封面插图（含 50 位精度 Hardy $Z(t)$ 曲线、前六个非平凡零点与可点击跳转的证明路线图）。
 
 ## 本地阅读 HTML

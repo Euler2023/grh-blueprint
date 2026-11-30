@@ -45,4 +45,5 @@ python3 figures/plot_critical_strip.py
 
 ## Updates
 
+- **2026-11-30**：重写中英文版摘要（说明基于 Luke Sernau 的 `lsernau/grh-lean` 与 Codex/Gemini 的成书及核对过程、24 平方和到 Theta 提升的背景草稿、学术界核验声明以及 Hexagon 分享与源码仓库链接）；同步重编中英文 PDF，并打包面向 `hexagonmath.org` 提交的英文独立源码包 [GRH_Monograph_EN_hexagon.zip](GRH_Monograph_EN_hexagon.zip)（入口 `main.tex`，自包含 `chapters/`、`figures/`、`references.bib` 与预编译 `main.bbl`，兼容 `pdfLaTeX`、`XeLaTeX` 与 `LuaLaTeX` 无告警编译）。
 - **2026-11-28**：更新中英文版前言的历史背景（补充 Hardy《Ramanujan》第九、十讲的 $r_{24}(1)=48$ 与 $\rho_{24}(1)=16/691$、Siegel--Weil 公式与质量比、$\tau(n)$ 与 Deligne/Weil 猜想、Stepanov--Bombieri 及 Terence Tao 2026 年 10 月关于阿代尔 Stepanov 方法的评述）；新增中英文双语**附录 C**（[appendixC.tex](appendixC.tex) / [en/appendixC.tex](en/appendixC.tex)，从 Hardy 平方和到 Siegel--Weil 公式、$\rho_{24}(1)=16/691$ 双侧详证与 GRH 证明导读），并同步更新参考文献与双语 PDF。
