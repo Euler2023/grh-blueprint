@@ -12,7 +12,7 @@
 
 ## 中英文专著
 
-《从 Theta 提升到广义 Riemann 猜想的证明》（*From Theta Lifts to the Proof of the Generalized Riemann Hypothesis*）以蓝图为基础，详述 Theta 提升和主不等式的证明，并说明如何由主不等式推出 Riemann 猜想与 Dirichlet $L$ 函数的广义 Riemann 猜想。正文中的 Lean 链接指向上游源码的固定提交和行号，现同时提供中文版与英文版。
+《从 Theta 提升到广义 Riemann 猜想的证明》（*From Theta Lifts to the Proof of the Generalized Riemann Hypothesis*）以蓝图为基础，详述 Theta 提升和主不等式的证明，并说明如何由主不等式推出 Riemann 猜想与 Dirichlet $L$ 函数的广义 Riemann 猜想。正文中的 Lean 链接指向上游源码的固定提交和行号，现同时提供中文版与英文版；英文版亦已在 [Hexagon](https://hexagonmath.org/2611.01479v1)（`https://hexagonmath.org/2611.01479v1`）发布并提供下载。
 
 <p align="center">
   <a href="monograph/GRH_Monograph.pdf" title="打开中文版专著 PDF">
@@ -23,6 +23,7 @@
   </a>
 </p>
 
+- [在 Hexagon 下载英文专著（`2611.01479v1`）](https://hexagonmath.org/2611.01479v1)
 - [在 GitHub 预览中文专著 PDF](monograph/GRH_Monograph.pdf)
 - [在 GitHub 预览英文专著 PDF](monograph/GRH_Monograph_EN.pdf)
 - [英文版 Hexagon 提交源码包（ZIP）](monograph/GRH_Monograph_EN_hexagon.zip)
@@ -30,6 +31,7 @@
 
 ## Updates
 
+- **2026-12-01**：英文版专著已上线 Hexagon，在 `README.md`、`README.zh.md`、`monograph/README.md` 以及中英文专著摘要中补充精确发布与下载链接（[https://hexagonmath.org/2611.01479v1](https://hexagonmath.org/2611.01479v1)），同步重编中英文专著 PDF 并更新 `monograph/GRH_Monograph_EN_hexagon.zip`。
 - **2026-11-30**：将仓库默认 README 与 GitHub About 简介切换为英文（中文版移至 `README.zh.md`）；重写中英文专著摘要（补充基于 `lsernau/grh-lean` 及 Codex/Gemini 的编写与核对流程、24 平方和到 Theta 提升的背景草稿及 Hexagon 公开核验说明），重编中英文 PDF，并新增面向 `hexagonmath.org` 提交的纯 `.tex` 自包含英文源码压缩包 `monograph/GRH_Monograph_EN_hexagon.zip`（内联参考文献，兼容 `pdfLaTeX`/`XeLaTeX`/`LuaLaTeX`）。
 - **2026-11-27**：新增完整英文版专著（`monograph/GRH_Monograph_EN.pdf` 及 `monograph/en/` 源码）；更新中文版专著修订内容与中英文书名；重绘中英文共用的全矢量 TikZ 封面插图（含 50 位精度 Hardy $Z(t)$ 曲线、前六个非平凡零点与可点击跳转的证明路线图）。
 
