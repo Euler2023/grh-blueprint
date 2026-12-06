@@ -5,6 +5,7 @@
 - 中文版 PDF：[GRH_Monograph.pdf](GRH_Monograph.pdf)
 - 英文版 PDF：[GRH_Monograph_EN.pdf](GRH_Monograph_EN.pdf)
 - Hexagon 下载（英文版）：[https://hexagonmath.org/2611.01479v1](https://hexagonmath.org/2611.01479v1)
+- 收录站点：[https://riemannhypothesissolved.com/](https://riemannhypothesissolved.com/)
 
 两版均在前言之后安排一页竖版证明依赖图，可从目录或前言跳转。图中编号链接至正文对应结果。
 
@@ -46,6 +47,7 @@ python3 figures/plot_critical_strip.py
 
 ## Updates
 
+- **2026-12-06**：补充本项目已被 [riemannhypothesissolved.com](https://riemannhypothesissolved.com/) 收录的链接说明。
 - **2026-12-01**：英文版专著已上线 Hexagon，在简介与中英文摘要中补充精确发布与下载链接（[https://hexagonmath.org/2611.01479v1](https://hexagonmath.org/2611.01479v1)），同步重编中英文 PDF 并更新 [GRH_Monograph_EN_hexagon.zip](GRH_Monograph_EN_hexagon.zip)。
 - **2026-11-30**：重写中英文版摘要（说明基于 Luke Sernau 的 `lsernau/grh-lean` 与 Codex/Gemini 的成书及核对过程、24 平方和到 Theta 提升的背景草稿、学术界核验声明以及 Hexagon 分享与源码仓库链接）；同步重编中英文 PDF，并打包面向 `hexagonmath.org` 提交的纯 `.tex` 英文独立源码包 [GRH_Monograph_EN_hexagon.zip](GRH_Monograph_EN_hexagon.zip)（入口 `main.tex`，仅含 18 个 `.tex` 文件、已将 80 条参考文献内联至 `backmatter.tex`，兼容 `pdfLaTeX`、`XeLaTeX` 与 `LuaLaTeX` 无告警编译）。
 - **2026-11-28**：更新中英文版前言的历史背景（补充 Hardy《Ramanujan》第九、十讲的 $r_{24}(1)=48$ 与 $\rho_{24}(1)=16/691$、Siegel--Weil 公式与质量比、$\tau(n)$ 与 Deligne/Weil 猜想、Stepanov--Bombieri 及 Terence Tao 2026 年 10 月关于阿代尔 Stepanov 方法的评述）；新增中英文双语**附录 C**（[appendixC.tex](appendixC.tex) / [en/appendixC.tex](en/appendixC.tex)，从 Hardy 平方和到 Siegel--Weil 公式、$\rho_{24}(1)=16/691$ 双侧详证与 GRH 证明导读），并同步更新参考文献与双语 PDF。

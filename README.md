@@ -2,6 +2,8 @@
 
 **English** · [简体中文](README.zh.md)
 
+> Featured on [riemannhypothesissolved.com](https://riemannhypothesissolved.com/) — an interactive map and resource hub for the Lean 4 proof of the Riemann hypothesis.
+
 ## Lean blueprint
 
 This Chinese-language blueprint is based on the readable edition of [lsernau/grh-lean](https://github.com/lsernau/grh-lean), a Lean formalization of the generalized Riemann hypothesis for Dirichlet L-functions. Its five chapters cover the geometric data and weighted prime remainders, the proofs of Theorems A, B, and C and the main inequality, and the deductions leading to the five public theorems. The HTML edition includes an interactive dependency graph with links to the statements, proofs, and corresponding Lean declarations.
@@ -31,6 +33,7 @@ This Chinese-language blueprint is based on the readable edition of [lsernau/grh
 
 ## Updates
 
+- **2026-12-06**: Noted that this project is featured on [riemannhypothesissolved.com](https://riemannhypothesissolved.com/) in `README.md`, `README.zh.md`, and `monograph/README.md`.
 - **2026-12-01**: Added the Hexagon release and download link ([https://hexagonmath.org/2611.01479v1](https://hexagonmath.org/2611.01479v1)) to `README.md`, `README.zh.md`, `monograph/README.md`, and both the English and Chinese monograph abstracts; rebuilt both monograph PDFs and updated `monograph/GRH_Monograph_EN_hexagon.zip`.
 - **2026-11-30**: Switched the primary repository README to English (`README.md`, with the Chinese edition moved to `README.zh.md`) and updated the GitHub About description to English. Rewrote the English and Chinese monograph abstracts detailing the `lsernau/grh-lean` source, the Codex/Gemini drafting and verification workflow, the 24-squares-to-theta-lifts background draft, and sharing on Hexagon (`hexagonmath.org`); rebuilt both PDFs and added the pure-`.tex` self-contained English submission archive `monograph/GRH_Monograph_EN_hexagon.zip` (inlined bibliography, portable `pdfLaTeX`/`XeLaTeX`/`LuaLaTeX`).
 - **2026-11-27**: Added the full English monograph edition (`monograph/GRH_Monograph_EN.pdf` and `monograph/en/`), updated the Chinese monograph edition and bilingual titles, and introduced a redesigned shared vector TikZ cover illustration featuring a 50-digit Hardy $Z(t)$ curve, the first six nontrivial zeros, and a clickable proof roadmap.

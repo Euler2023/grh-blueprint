@@ -2,6 +2,8 @@
 
 [English](README.md) · **简体中文**
 
+> 本项目已被 [riemannhypothesissolved.com](https://riemannhypothesissolved.com/) 收录（Riemann 猜想 Lean 4 证明交互式导览与资源站）。
+
 ## Lean 证明蓝图
 
 这份中文蓝图根据上游项目 [lsernau/grh-lean](https://github.com/lsernau/grh-lean) 的可读版 Lean 证明编写，导读其中的五条公开定理。正文从几何数据和带权素数余项出发，逐步说明定理 A、B、C、主不等式及其到零点结论的证明链。HTML 版附有交互依赖图，节点可跳转至相应陈述和 Lean 源码。
@@ -31,6 +33,7 @@
 
 ## Updates
 
+- **2026-12-06**：在 `README.md`、`README.zh.md` 与 `monograph/README.md` 中补充本项目已被 [riemannhypothesissolved.com](https://riemannhypothesissolved.com/) 收录的说明与链接。
 - **2026-12-01**：英文版专著已上线 Hexagon，在 `README.md`、`README.zh.md`、`monograph/README.md` 以及中英文专著摘要中补充精确发布与下载链接（[https://hexagonmath.org/2611.01479v1](https://hexagonmath.org/2611.01479v1)），同步重编中英文专著 PDF 并更新 `monograph/GRH_Monograph_EN_hexagon.zip`。
 - **2026-11-30**：将仓库默认 README 与 GitHub About 简介切换为英文（中文版移至 `README.zh.md`）；重写中英文专著摘要（补充基于 `lsernau/grh-lean` 及 Codex/Gemini 的编写与核对流程、24 平方和到 Theta 提升的背景草稿及 Hexagon 公开核验说明），重编中英文 PDF，并新增面向 `hexagonmath.org` 提交的纯 `.tex` 自包含英文源码压缩包 `monograph/GRH_Monograph_EN_hexagon.zip`（内联参考文献，兼容 `pdfLaTeX`/`XeLaTeX`/`LuaLaTeX`）。
 - **2026-11-27**：新增完整英文版专著（`monograph/GRH_Monograph_EN.pdf` 及 `monograph/en/` 源码）；更新中文版专著修订内容与中英文书名；重绘中英文共用的全矢量 TikZ 封面插图（含 50 位精度 Hardy $Z(t)$ 曲线、前六个非平凡零点与可点击跳转的证明路线图）。
